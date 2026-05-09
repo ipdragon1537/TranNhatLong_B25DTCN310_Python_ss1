@@ -1,0 +1,8 @@
+a = int(input("Nhập a:"))
+b = float(input("Nhập b:"))
+c = str(input("Nhập c:"))
+d = bool(input("Nhập d:"))
+print("a:", a, type(a))
+print("b:", b, type(b))
+print("c:", c, type(c))
+print("d:", d, type(d))
